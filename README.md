@@ -2,7 +2,7 @@
 
 A Python tool to find member forces in a simple symmetric truss using joint equilibrium and NumPy.
 
-![Truss member forces](truss_forces.png)
+![Truss member forces](truss.png)
 
 ## Problem
 
